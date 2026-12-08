@@ -11,7 +11,7 @@
 
 The AI Email Intelligence & Automation Platform is an end-to-end AI-powered system designed to intelligently analyze, classify, summarize, and automate email management.
 
-The platform combines custom-trained Machine Learning models, Natural Language Processing (NLP), pretrained Transformers, Large Language Models (LLMs), REST APIs, and workflow automation to improve email management and reduce manual effort.
+The platform combines custom-trained Machine Learning models, Natural Language Processing (NLP), pretrained Transformers, Large Language Models (LLMs), REST APIs, and workflow automation(n8n) to improve email management and reduce manual effort.
 
 The project follows a modular architecture, enabling individual AI components to be independently developed, evaluated, tested, and integrated into a unified system.
 
