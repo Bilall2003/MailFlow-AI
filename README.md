@@ -135,7 +135,7 @@ The custom-trained machine learning components follow a structured development p
 1. Dataset collection and exploration
 2. Data cleaning and preprocessing
 
-📈 Project Status
+## 📈 Project Status
 
 Currently under active development.
 
@@ -143,7 +143,7 @@ The core Machine Learning and Transformer-based components have been developed. 
 
 The long-term objective is to deliver a complete AI-powered email management and automation system.
 
-👨‍💻 Author
+## 👨‍💻 Author
 
 Bilal Ahmed
 
