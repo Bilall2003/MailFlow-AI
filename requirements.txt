@@ -1,0 +1,31 @@
+# Data processing
+numpy
+pandas
+scipy
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Natural Language Processing
+transformers
+torch
+tokenizers
+sentencepiece
+
+# Backend and REST API
+Flask
+requests
+
+# Experiment tracking
+mlflow
+
+# Data visualization and evaluation
+matplotlib
+seaborn
+
+# Dataset loading
+datasets
+
+# Environment variables
+python-dotenv
