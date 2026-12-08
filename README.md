@@ -134,3 +134,21 @@ The custom-trained machine learning components follow a structured development p
 
 1. Dataset collection and exploration
 2. Data cleaning and preprocessing
+
+📈 Project Status
+
+Currently under active development.
+
+The core Machine Learning and Transformer-based components have been developed. The current development phase focuses on integrating existing AI modules into a unified Flask backend, followed by initial workflow automation using n8n.
+
+The long-term objective is to deliver a complete AI-powered email management and automation system.
+
+👨‍💻 Author
+
+Bilal Ahmed
+
+Computer Science Student | AI & Machine Learning
+
+Interested in Machine Learning Engineering, Natural Language Processing, Generative AI, and intelligent automation systems.
+
+GitHub: https://github.com/Bilall2003
