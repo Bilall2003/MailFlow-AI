@@ -4,7 +4,7 @@ import joblib
 
 app = Flask(__name__)
 
-model = joblib.load("multi_nomial_1.joblib")
+model = joblib.load("src/spam/multi_nomial_1.joblib")
 
 
 @app.route("/")
