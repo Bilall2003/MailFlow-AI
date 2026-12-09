@@ -8,7 +8,7 @@ scikit-learn
 joblib
 
 # Natural Language Processing
-transformers
+transformers==4.41.2
 torch
 tokenizers
 sentencepiece
