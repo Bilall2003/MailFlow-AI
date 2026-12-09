@@ -1,5 +1,5 @@
 from flask import Flask,request,jsonify
-from summarizer import summ_model
+from summarizer import summarize
 
 
 app=Flask(__name__)
@@ -26,7 +26,7 @@ def summarize():
 
         email_text=data["text"]
 
-        model_summ=summ_model(email_text)
+        model_summ=summarize(email_text)
 
         return jsonify({
             "Email":email_text,
