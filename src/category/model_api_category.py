@@ -5,8 +5,8 @@ import numpy as np
 
 app=Flask(__name__)
 
-model=joblib.load("category_classifier_SVC_randomsearch_1.joblib")
-encoder=joblib.load("label_binarizer.joblib")
+model=joblib.load("src/category_classifier_SVC_randomsearch_1.joblib")
+encoder=joblib.load("src/label_binarizer.joblib")
 
 @app.route("/")
 
