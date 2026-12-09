@@ -10,7 +10,7 @@ client = OpenAI(
 )
 
 
-def summarize(text_input):
+def summarization(text_input):
 
     if not text_input or not text_input.strip():
         return "Nothing to Summarize..."
