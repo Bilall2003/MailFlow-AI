@@ -2,7 +2,7 @@ from transformers import pipeline
 
 sentiment_pipeline = pipeline(
     "sentiment-analysis",
-    model="distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+    model="cardiffnlp/twitter-roberta-base-sentiment-latest",
     device=-1
 )
 
