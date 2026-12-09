@@ -4,7 +4,7 @@ import joblib
 
 app=Flask(__name__)
 
-model=joblib.load("log_reg_1_priority.joblib")
+model=joblib.load("src/priority/log_reg_1_priority.joblib")
 @app.route("/")
 
 def home(message="Running!!!!!!!!!"):
