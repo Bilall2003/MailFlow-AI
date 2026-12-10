@@ -48,6 +48,7 @@ The project follows a modular architecture, enabling individual AI components to
 
 ## 🏗️ Planned System Architecture
 
+[![Architecture diagram of bilall2003/ai-email-intelligence-automation-platform](https://gitdiagram.com/bilall2003/ai-email-intelligence-automation-platform/diagram.png)](https://gitdiagram.com/bilall2003/ai-email-intelligence-automation-platform?utm_source=readme&utm_medium=picture)
 
 
 ## 🛠️ Technology Stack
