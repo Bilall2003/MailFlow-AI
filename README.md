@@ -48,43 +48,7 @@ The project follows a modular architecture, enabling individual AI components to
 
 ## 🏗️ Planned System Architecture
 
-```text
-          Incoming Email / Gmail
-                    |
-                    v
-            n8n Automation
-                    |
-                    v
-             Flask REST API
-                    |
-                    v
-     +-----------------------------+
-     |   AI Intelligence Engine    |
-     |-----------------------------|
-     |  Spam Detection             |
-     |  Email Categorization       |
-     |  Priority Detection         |
-     |  Sentiment Analysis         |
-     |  Email Summarization        |
-     |  Named Entity Recognition   |
-     |  LLM Reply Generation       |
-     +-----------------------------+
-                    |
-                    v
-           Structured JSON Output
-                    |
-                    v
-              SQLite Database
-                    |
-                    v
-            Streamlit Dashboard
-                    |
-                    v
-               User Approval
-                    |
-                    v
-                Gmail Draft
-```
+
 
 ## 🛠️ Technology Stack
 
