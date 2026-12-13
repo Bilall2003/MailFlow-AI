@@ -8,6 +8,6 @@ sentiment_pipeline = pipeline(
 
 def predict_sentiment(email_text):
 
-    result = sentiment_pipeline(email_text)[0]
+    result = sentiment_pipeline(email_text)[0]["label"]
 
     return result
