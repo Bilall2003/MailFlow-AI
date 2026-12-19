@@ -19,7 +19,7 @@ def workflow(text_input):
     spam = spam_model.predict([text_input])[0]
 
     if spam == "spam":
-        return {"spam : {spam}"}
+        return {"spam ": spam}
 
     priority = priority_model.predict([text_input])[0]
 
