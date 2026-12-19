@@ -1,80 +1,93 @@
-from flask import Flask,request,jsonify
+
+from flask import Flask, request, jsonify
 import joblib
-from summarizer.summarizer import summarization
-from sentiment.sentiment import predict_sentiment
 import numpy as np
 
-spam_model=joblib.load("src/spam/multi_nomial_1.joblib")
-priority_model=joblib.load("src/priority/log_reg_1_priority.joblib")
-category_model=joblib.load("src/category/category_classifier_SVC_randomsearch_1.joblib")
-label_binarizer=joblib.load("src/category/label_binarizer.joblib")
+from summarizer.summarizer import summarization
+from sentiment.sentiment import predict_sentiment
+
+# Load trained models
+spam_model = joblib.load("src/spam/multi_nomial_1.joblib")
+priority_model = joblib.load("src/priority/log_reg_1_priority.joblib")
+category_model = joblib.load("src/category/category_classifier_SVC_randomsearch_1.joblib")
+label_binarizer = joblib.load("src/category/label_binarizer.joblib")
 
 def workflow(text_input):
 
-    if text_input:
+    spam = spam_model.predict([text_input])[0]
 
-        prediction1=spam_model.predict([text_input])[0]
-        prediction2=priority_model.predict([text_input])[0]
-        probablity=category_model.predict_proba([text_input])[0]
-        
-        threshold=0.3
+    priority = priority_model.predict([text_input])[0]
 
-        prediction3=(probablity>=threshold).astype(int)
+    probability = category_model.predict_proba([text_input])[0]
 
-        if prediction3.sum()==0:
+    threshold = 0.3
 
-            prediction3[np.argmax(probablity)]=1
-        
-        pred_name=label_binarizer.inverse_transform(prediction3.reshape(1,-1))
+    prediction = (probability >= threshold).astype(int)
 
-        prediction4=summarization(text_input)
-        prediction5=predict_sentiment(text_input)
+    if prediction.sum() == 0:
+        prediction[np.argmax(probability)] = 1
 
-        return (
-            prediction1,
-            prediction2,
-            pred_name[0],
-            prediction4,
-            prediction5,
-        )
+    category = label_binarizer.inverse_transform(
+        prediction.reshape(1, -1)
+    )
 
-app=Flask(__name__)
+    summary = summarization(text_input)
+    sentiment = predict_sentiment(text_input)
+
+    return {
+        "spam/ham": str(spam),
+        "priority": str(priority),
+        "category": list(category[0]),
+        "summary": summary,
+        "sentiment": sentiment
+    }
+
+
+app = Flask(__name__)
 
 @app.route("/")
+def home():
+    return "Main API is running successfully!"
 
-def home(message="main_api.py is running......."):
-
-    return message
 
 @app.route("/predict", methods=["POST"])
-
 def predict():
 
     try:
 
-        data=request.get_json()
+        data = request.get_json(silent=True)
 
-        if not data or not data.get("text"):
-
+        if not isinstance(data, dict):
             return jsonify({
-                "error":"data not available....",
-            }),400
+                "status": "Failed",
+                "error": "Invalid JSON data"
+            }), 400
 
-        text_input=data["text"]
-        all_in_one_pred=workflow(text_input)
+        text_input = data.get("text")
+
+        if not isinstance(text_input, str) or not text_input.strip():
+            return jsonify({
+                "status": "Failed",
+                "error": "Email text is required"
+            }), 400
+
+        result = workflow(text_input)
 
         return jsonify({
-            "status":"Successfull",
-            "User_input":text_input,
-            "Output":all_in_one_pred
-        }),200
+            "status": "Successful",
+            "email": text_input,
+            "output": result
+        }), 200
 
-    except Exception as e:
-    
+    except Exception:
+
+        app.logger.exception("Email processing failed")
+
         return jsonify({
-            "error":str(e)
-        }),400
+            "status": "Failed",
+            "error": "Internal processing error"
+        }), 500
 
 
-if __name__=="__main__":
-    app.run(debug=True,port=5007)
+if __name__ == "__main__":
+    app.run(debug=True, port=5007)
