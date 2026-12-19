@@ -19,13 +19,13 @@ def workflow(text_input):
         
         threshold=0.3
 
-        final_prob=(probablity>=threshold).astype(int)
+        prediction3=(probablity>=threshold).astype(int)
 
-        if final_prob.sum()==0:
+        if prediction3.sum()==0:
 
-            final_prob[np.argmax(probablity)]=1
+            prediction3[np.argmax(probablity)]=1
         
-        pred_name=label_binarizer.inverse_transform(final_prob.reshape(1,-1))
+        pred_name=label_binarizer.inverse_transform(prediction3.reshape(1,-1))
 
         prediction4=summarization(text_input)
         prediction5=predict_sentiment(text_input)
