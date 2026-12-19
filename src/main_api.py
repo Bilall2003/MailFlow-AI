@@ -2,6 +2,8 @@
 from flask import Flask, request, jsonify
 import joblib
 import numpy as np
+import os
+import hmac
 
 from summarizer.summarizer import summarization
 from sentiment.sentiment import predict_sentiment
@@ -44,6 +46,20 @@ def workflow(text_input):
 
 
 app = Flask(__name__)
+
+API_KEY = os.environ["N8N_API_KEY"]
+
+@app.before_request
+def verify_api_key():
+
+    key = request.headers.get("X-API-Key", "")
+
+    if not hmac.compare_digest(
+        key.encode(), API_KEY.encode()
+    ):
+        return jsonify({
+            "error": "Unauthorized"
+        }), 401
 
 @app.route("/")
 def home():
