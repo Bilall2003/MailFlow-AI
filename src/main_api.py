@@ -9,17 +9,11 @@ from summarizer.summarizer import summarization
 from sentiment.sentiment import predict_sentiment
 
 # Load trained models
-spam_model = joblib.load("src/spam/multi_nomial_1.joblib")
 priority_model = joblib.load("src/priority/log_reg_1_priority.joblib")
 category_model = joblib.load("src/category/category_classifier_SVC_randomsearch_1.joblib")
 label_binarizer = joblib.load("src/category/label_binarizer.joblib")
 
 def workflow(text_input):
-
-    spam = spam_model.predict([text_input])[0]
-
-    if spam == "spam":
-        return {"spam ": spam}
 
     priority = priority_model.predict([text_input])[0]
 
@@ -40,7 +34,6 @@ def workflow(text_input):
     sentiment = predict_sentiment(text_input)
 
     return {
-        "spam/ham": str(spam),
         "priority": str(priority),
         "category": list(category[0]),
         "summary": summary,
@@ -109,4 +102,4 @@ def predict():
 
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", debug=False, port=5007)
+    app.run(host="0.0.0.0", debug=False, port=5007, use_reloader=True)
