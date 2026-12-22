@@ -33,6 +33,8 @@ def workflow(text_input):
     summary = summarization(text_input)
     sentiment = predict_sentiment(text_input)
 
+    print(priority_model.classes_)
+
     return {
         "priority": str(priority),
         "category": list(category[0]),
