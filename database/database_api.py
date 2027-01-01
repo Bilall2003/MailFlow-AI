@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 import uvicorn
 from database.schema import emailcheck
+from database.database_file import check_email_exists
 
 app= FastAPI(
     title="email_intelligence db",
@@ -21,8 +22,11 @@ def check_email(data: emailcheck):
 
     email_id = data.email_id
 
+    email_exist=check_email_exists(email_id)
+
     return {
         "email_id": email_id,
+        "email_exist":email_exist,
         "message": "Email ID received successfully"
     }
 
