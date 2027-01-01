@@ -115,8 +115,37 @@ def check_email_exists(email_id):
 
     return result is not None
 
+def insert_email(email_id, sender, subject, received_at):
+
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    try:
+        cursor.execute("""
+            INSERT INTO emails
+            (email_id, sender, subject, received_at)
+            VALUES (?, ?, ?, ?)
+            ON CONFLICT(email_id) DO NOTHING
+        """, (email_id, sender, subject, received_at))
+
+        inserted = cursor.rowcount == 1
+        conn.commit()
+
+        return inserted
+
+    finally:
+        conn.close()
+
 
 if __name__ == "__main__":
     create_tables()
-    show_tables()
-    print("All four tables created successfully")
+
+    result = insert_email(
+        "abc123",
+        "sarah@example.com",
+        "Interview Confirmation",
+        "2027-01-01 15:00:00"
+    )
+
+    print("Inserted:", result)
+    print("Exists:", check_email_exists("abc123"))
