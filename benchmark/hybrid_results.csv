@@ -1,0 +1,11 @@
+﻿email_id,email,spam,priority,category
+1,"Subject: Interview invitation — Hi Bilal, could you join our ML team on January 8, 2027 at 3 PM PKT? Please confirm by January 5 and include your portfolio link. Regards, Sara",ham,High,"[""Newsletters""]"
+2,Subject: Your order is on its way — We shipped order 4832 this morning. The courier expects to deliver your headphones within two business days. No signature is required.,spam,Low,"[""Events & Invitations""]"
+3,"Subject: WINNER! — Your email won $8,000 in our worldwide draw! Reply with WIN NOW within 60 minutes to release the prize. No entry required!",spam,High,"[""Events & Invitations""]"
+4,"Subject: Missing project report — Bilal, the submission portal shows only your slides. Upload the report by 5 PM on January 6, 2027 or the panel cannot grade your project. Dr. Khan",ham,High,"[""Business""]"
+5,"Subject: Dinner at our place — Hey, we're making biryani on Saturday. Can you bring the board game and let me know if your brother is coming too?",ham,Low,"[""Personal""]"
+6,Subject: December engineering digest — This month we reduced build times by 18% and welcomed three interns. The recording of our last tech talk is now in the team archive.,ham,Low,"[""Business""]"
+7,Subject: Invoice 714 charged twice — I'm frustrated that the second charge is still there after two weeks. Please investigate and email me a refund update by noon tomorrow. Nadia,ham,Low,"[""Business"",""Events & Invitations""]"
+8,"Subject: A thousand followers overnight — Buy 1,000 instant followers for the price of a coffee. Guaranteed viral growth on every platform! Reply BOOST for our secret deal.",spam,Low,"[""Business"",""Newsletters""]"
+9,Subject: Workshop room change — The January 10 Python workshop has moved from Lab 4 to Room 201. Your existing registration is valid. The start time remains 10 AM.,ham,Medium,"[""Personal""]"
+10,Subject: Revised proposal — Thanks for the clear budget breakdown. Could you send a version without the optional support package? We will review it at our next planning meeting.,ham,Low,"[""Business""]"

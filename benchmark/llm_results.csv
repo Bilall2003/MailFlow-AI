@@ -1,0 +1,139 @@
+﻿text
+"{
+  ""spam"": ""ham"",
+  ""priority"": ""High"",
+  ""category"": [""Job Application"", ""Events & Invitations""],
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Sara invites Bilal to an ML team interview on January 8, 2027, at 3 PM PKT and requests confirmation and a portfolio link by January 5."",
+  ""actions"": [
+    {
+      ""action"": ""Confirm interview attendance and provide a portfolio link."",
+      ""deadline"": ""January 5, 2027""
+    }
+  ],
+  ""reply_required"": true,
+  ""suggested_reply"": ""Hi Sara,\n\nThank you for the interview invitation. [Please insert your availability for January 8 at 3 PM PKT.]\n\nMy portfolio: [portfolio link]\n\nBest,\nBilal""
+}"
+"{
+  ""spam"": ""ham"",
+  ""priority"": ""Low"",
+  ""category"": [""Business""],
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Order 4832 has shipped and the headphones are expected within two business days. No signature is required."",
+  ""actions"": [],
+  ""reply_required"": false,
+  ""suggested_reply"": null
+}"
+"{
+  ""spam"": ""spam"",
+  ""priority"": null,
+  ""category"": [],
+  ""sentiment"": null,
+  ""summary"": null,
+  ""actions"": [],
+  ""reply_required"": null,
+  ""suggested_reply"": null
+}"
+"{
+  ""spam"": ""ham"",
+  ""priority"": ""High"",
+  ""category"": [""Reminders""],
+  ""sentiment"": ""neutral"",
+  ""summary"": ""Dr. Khan says Bilal’s project report is missing from the submission portal and must be uploaded for the panel to grade the project."",
+  ""actions"": [
+    {
+      ""action"": ""Upload the project report to the submission portal."",
+      ""deadline"": ""2027-01-06 17:00""
+    }
+  ],
+  ""reply_required"": false,
+  ""suggested_reply"": null
+}"
+"{
+  ""spam"": ""ham"",
+  ""priority"": ""Low"",
+  ""category"": [""Personal"", ""Events & Invitations""],
+  ""sentiment"": ""positive"",
+  ""summary"": ""The sender invites you to dinner on Saturday, asks you to bring a board game, and wants to know if your brother is coming."",
+  ""actions"": [
+    {
+      ""action"": ""Bring the board game."",
+      ""deadline"": ""Saturday""
+    },
+    {
+      ""action"": ""Let the sender know whether your brother is coming."",
+      ""deadline"": null
+    }
+  ],
+  ""reply_required"": true,
+  ""suggested_reply"": ""Thanks for the invitation! I need to confirm whether my brother is coming and whether I can bring the board game.""
+}"
+"{
+  ""spam"": ""ham"",
+  ""priority"": ""Low"",
+  ""category"": [""Business"", ""Newsletters""],
+  ""sentiment"": ""positive"",
+  ""summary"": ""The engineering digest reports an 18% reduction in build times, welcomes three interns, and notes that the latest tech talk recording is available in the team archive."",
+  ""actions"": [],
+  ""reply_required"": false,
+  ""suggested_reply"": null
+}"
+"{
+  ""spam"": ""ham"",
+  ""priority"": ""High"",
+  ""category"": [""Customer Support"", ""Finance & Bills""],
+  ""sentiment"": ""negative"",
+  ""summary"": ""Nadia reports that invoice 714 was charged twice and the duplicate charge remains after two weeks. She requests a refund update by noon tomorrow."",
+  ""actions"": [
+    {
+      ""action"": ""Investigate the duplicate charge for invoice 714."",
+      ""deadline"": null
+    },
+    {
+      ""action"": ""Email Nadia a refund update."",
+      ""deadline"": ""noon tomorrow""
+    }
+  ],
+  ""reply_required"": true,
+  ""suggested_reply"": ""Hi Nadia,\n\nI'm sorry that the duplicate charge remains unresolved. Thank you for bringing this to our attention. Your request for a refund update by noon tomorrow is noted.\n\nBest regards""
+}"
+"{
+  ""spam"": ""spam"",
+  ""priority"": null,
+  ""category"": [],
+  ""sentiment"": null,
+  ""summary"": null,
+  ""actions"": [],
+  ""reply_required"": null,
+  ""suggested_reply"": null
+}"
+"{
+  ""spam"": ""ham"",
+  ""priority"": ""Medium"",
+  ""category"": [""Events & Invitations""],
+  ""sentiment"": ""neutral"",
+  ""summary"": ""The January 10 Python workshop has moved from Lab 4 to Room 201. It still starts at 10 AM, and existing registrations remain valid."",
+  ""actions"": [
+    {
+      ""action"": ""Attend the Python workshop in Room 201."",
+      ""deadline"": ""January 10 at 10 AM""
+    }
+  ],
+  ""reply_required"": false,
+  ""suggested_reply"": null
+}"
+"{
+  ""spam"": ""ham"",
+  ""priority"": ""Medium"",
+  ""category"": [""Business""],
+  ""sentiment"": ""positive"",
+  ""summary"": ""The sender requests a revised proposal without the optional support package for review at their next planning meeting."",
+  ""actions"": [
+    {
+      ""action"": ""Send a revised proposal without the optional support package."",
+      ""deadline"": null
+    }
+  ],
+  ""reply_required"": true,
+  ""suggested_reply"": ""Thank you for the feedback. I understand you would like a revised proposal without the optional support package for your planning meeting.""
+}"
